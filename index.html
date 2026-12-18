@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub | Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>🎓 StudentHub</h2>
+
+        <nav>
+            <a class="active" href="#">🏠 Dashboard</a>
+            <a href="#registration">📝 Registration</a>
+            <a href="#students">👩‍🎓 Students</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            ✨ Learn • Grow • Achieve
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Welcome Back! 👋</h1>
+                <p>Manage your students in one place.</p>
+            </div>
+
+            <div class="profile">👩‍💻 Admin</div>
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="stats">
+
+            <div class="stat-card purple">
+                <span>👩‍🎓</span>
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="stat-card pink">
+                <span>💻</span>
+                <h3>Departments</h3>
+                <h2>4</h2>
+            </div>
+
+            <div class="stat-card blue">
+                <span>✨</span>
+                <h3>Platform</h3>
+                <h2>Active</h2>
+            </div>
+
+        </section>
+
+        <!-- Registration Form -->
+        <section class="form-section" id="registration">
+
+            <h2>📝 Student Registration</h2>
+            <p class="subtitle">
+                Add a new student to your database.
+            </p>
+
+            <form id="studentForm">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Student Name</label>
+                        <input type="text" id="name"
+                        placeholder="Enter full name" required>
+                    </div>
+
+                    <div>
+                        <label>Email Address</label>
+                        <input type="email" id="email"
+                        placeholder="Enter email" required>
+                    </div>
+
+                    <div>
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone"
+                        placeholder="Enter phone number"
+                        pattern="[0-9]{10}" required>
+                    </div>
+
+                    <div>
+                        <label>Department</label>
+
+                        <select id="department" required>
+                            <option value="">Choose department</option>
+                            <option>IT</option>
+                            <option>CSE</option>
+                            <option>ECE</option>
+                            <option>AI & DS</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    + Register Student
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Student List -->
+        <section class="students-section" id="students">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>👩‍🎓 Student Directory</h2>
+                    <p class="subtitle">
+                        View and manage student records.
+                    </p>
+                </div>
+
+                <input type="text" id="search"
+                placeholder="🔍 Search students...">
+
+            </div>
+
+            <div id="studentList"></div>
+
+        </section>
+
+        <footer>
+            Made with 💜 | StudentHub Management System
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
